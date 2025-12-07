@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #006400;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #008000;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    color: white;
+    font-size: 27px;
+}
+
+.header img {
+display: block;
+width: 318px;
+margin-left: auto;
+margin-right: auto;
+border-radius: 50%;
+}
+
+.all-articles {
+    color: white;
+    font-size: 16px;
+    margin-left: 20px;
+}
+
+.archive {
+    padding: 20px;
+}
+
+.one-post {
+    background-color: #008000;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.post-title {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.article-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.article-author, .article-created-date {
+    font-size: 18px;
+}
+
+.article-text {
+    font-size: 15px;
